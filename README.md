@@ -28,7 +28,7 @@
 ## CSV
 
 * [xsv](https://github.com/BurntSushi/xsv) ⚠️ Archived - Fast CSV command line toolkit written in Rust.
-* [sc-im](https://github.com/andmarti1424/sc-im) ⭐ 5,721 | 🐛 115 | 🌐 C | 📅 2026-10-28 - ncurses spreadsheet program for terminal.
+* [sc-im](https://github.com/andmarti1424/sc-im) ⭐ 5,722 | 🐛 115 | 🌐 C | 📅 2026-10-28 - ncurses spreadsheet program for terminal.
 * [csvdiff](https://github.com/aswinkarthik/csvdiff) ⭐ 590 | 🐛 30 | 🌐 Go | 📅 2024-03-28 - Fast diff tool for comparing csv files.
 
 ## File system
@@ -39,7 +39,7 @@
 
 ## Fun
 
-* [primitive](https://github.com/fogleman/primitive) ⭐ 13,613 | 🐛 54 | 🌐 Go | 📅 2024-07-22 - reproducing images with geometric primitives.
+* [primitive](https://github.com/fogleman/primitive) ⭐ 13,614 | 🐛 54 | 🌐 Go | 📅 2024-07-22 - reproducing images with geometric primitives.
 
 ## Games
 
@@ -47,7 +47,7 @@
 
 ## Git
 
-* [hub](https://github.com/github/hub) ⭐ 22,958 | 🐛 294 | 🌐 Go | 📅 2024-02-02 - Wrapper around Git to extend it with features.
+* [hub](https://github.com/github/hub) ⭐ 22,957 | 🐛 294 | 🌐 Go | 📅 2024-02-02 - Wrapper around Git to extend it with features.
 * [fac](https://github.com/mkchoi212/fac) ⭐ 1,852 | 🐛 9 | 🌐 Go | 📅 2023-12-29 - Easy-to-use CUI for fixing git conflicts.
 * [git](https://www.explainshell.com/explain/git) - The stupid content tracker.
 * [tig](https://jonas.github.io/tig/) - Text-mode interface for git.
@@ -71,9 +71,9 @@
 
 ## macOS
 
-* [mas](https://github.com/mas-cli/mas) ⭐ 12,442 | 🐛 88 | 🌐 Swift | 📅 2026-11-24 - Command line interface for the Mac App Store.
+* [mas](https://github.com/mas-cli/mas) ⭐ 12,444 | 🐛 88 | 🌐 Swift | 📅 2026-11-24 - Command line interface for the Mac App Store.
 * [m-cli](https://github.com/rgcr/m-cli) ⭐ 9,924 | 🐛 14 | 🌐 Shell | 📅 2026-06-02 - Swiss Army Knife for macOS.
-* [displayplacer](https://github.com/jakehilborn/displayplacer) ⭐ 4,562 | 🐛 102 | 🌐 C | 📅 2024-06-05 - macOS command line utility to configure multi-display resolutions and arrangements. Essentially XRandR for macOS.
+* [displayplacer](https://github.com/jakehilborn/displayplacer) ⭐ 4,563 | 🐛 102 | 🌐 C | 📅 2024-06-05 - macOS command line utility to configure multi-display resolutions and arrangements. Essentially XRandR for macOS.
 * [iStats](https://github.com/Chris911/iStats) ⭐ 2,456 | 🐛 32 | 🌐 Ruby | 📅 2023-01-29 - Mac stats.
 * [switchaudio-osx](https://github.com/deweller/switchaudio-osx) ⭐ 1,459 | 🐛 21 | 🌐 C | 📅 2024-07-07 - Change the audio source for Mac OS X from the command line.
 * [do-not-disturb](https://github.com/sindresorhus/do-not-disturb-cli) ⚠️ Archived - Control the macOS `Do Not Disturb` feature.
@@ -86,12 +86,12 @@
 
 ## Networking
 
-* [httpie](https://github.com/httpie/httpie) ⭐ 38,758 | 🐛 369 | 🌐 Python | 📅 2024-12-17 - Modern, user-friendly command-line HTTP client for the API era.
-* [sshuttle](https://github.com/sshuttle/sshuttle) ⭐ 13,685 | 🐛 196 | 🌐 Python | 📅 2026-11-27 - Transparent proxy server that works as a poor man's VPN. Forwards over ssh. Doesn't require admin. Works with Linux and MacOS. Supports DNS tunneling.
-* [bandwhich](https://github.com/imsnif/bandwhich) ⭐ 12,138 | 🐛 57 | 🌐 Rust | 📅 2026-08-01 - CLI utility for displaying current network utilization by process, connection and remote IP/hostname.
-* [http-prompt](https://github.com/httpie/http-prompt) ⭐ 9,106 | 🐛 56 | 🌐 Python | 📅 2024-05-21 - Interactive command-line HTTP and API testing tool built on top of HTTPie with autocomplete, syntax highlighting, and more.
-* [sshfs](https://github.com/libfuse/sshfs) ⭐ 7,764 | 🐛 63 | 🌐 C | 📅 2026-11-14 - Network filesystem client to connect to SSH servers.
-* [curlie](https://github.com/rs/curlie) ⭐ 3,736 | 🐛 32 | 🌐 Go | 📅 2025-12-07 - Power of curl, the ease of use of httpie.
+* [httpie](https://github.com/httpie/httpie) ⭐ 38,766 | 🐛 371 | 🌐 Python | 📅 2024-12-17 - Modern, user-friendly command-line HTTP client for the API era.
+* [sshuttle](https://github.com/sshuttle/sshuttle) ⭐ 13,687 | 🐛 194 | 🌐 Python | 📅 2026-11-28 - Transparent proxy server that works as a poor man's VPN. Forwards over ssh. Doesn't require admin. Works with Linux and MacOS. Supports DNS tunneling.
+* [bandwhich](https://github.com/imsnif/bandwhich) ⭐ 12,146 | 🐛 57 | 🌐 Rust | 📅 2026-08-01 - CLI utility for displaying current network utilization by process, connection and remote IP/hostname.
+* [http-prompt](https://github.com/httpie/http-prompt) ⭐ 9,104 | 🐛 56 | 🌐 Python | 📅 2024-05-21 - Interactive command-line HTTP and API testing tool built on top of HTTPie with autocomplete, syntax highlighting, and more.
+* [sshfs](https://github.com/libfuse/sshfs) ⭐ 7,765 | 🐛 63 | 🌐 C | 📅 2026-11-28 - Network filesystem client to connect to SSH servers.
+* [curlie](https://github.com/rs/curlie) ⭐ 3,735 | 🐛 32 | 🌐 Go | 📅 2025-12-07 - Power of curl, the ease of use of httpie.
 * [neoss](https://github.com/PabloLec/neoss) ⭐ 236 | 🐛 13 | 🌐 TypeScript | 📅 2026-10-05 - Socket statistics visualization and explanation tool for Unix systems.
 * [Catflap](https://github.com/passcod/catflap) ⚠️ Archived - Creates a listening TCP socket and passes its FD to a child process.
 * [telnet](https://www.explainshell.com/explain/telnet) - User interface to the TELNET protocol.
@@ -110,24 +110,24 @@
 
 ## Productivity
 
-* [cb](https://github.com/Slackadays/Clipboard) ⭐ 5,949 | 🐛 27 | 🌐 C++ | 📅 2026-05-06 - Powerful clipboard manager for all platforms.
-* [eureka](https://github.com/simeg/eureka) ⭐ 887 | 🐛 6 | 🌐 Rust | 📅 2026-08-28 - CLI tool to input and store your ideas without leaving the terminal.
+* [cb](https://github.com/Slackadays/Clipboard) ⭐ 5,950 | 🐛 27 | 🌐 C++ | 📅 2026-05-06 - Powerful clipboard manager for all platforms.
+* [eureka](https://github.com/simeg/eureka) ⭐ 888 | 🐛 6 | 🌐 Rust | 📅 2026-08-28 - CLI tool to input and store your ideas without leaving the terminal.
 
 ## Python
 
-* [rq](https://github.com/rq/rq) ⭐ 10,713 | 🐛 289 | 🌐 Python | 📅 2026-11-27 - Simple job queues for Python.
+* [rq](https://github.com/rq/rq) ⭐ 10,712 | 🐛 287 | 🌐 Python | 📅 2026-11-28 - Simple job queues for Python.
 * [livepython](https://github.com/agermanidis/livepython) ⭐ 2,561 | 🐛 11 | 🌐 JavaScript | 📅 2019-01-22 - Visually trace python code in real-time.
 * [tg](https://github.com/paul-nameless/tg) ⭐ 1,203 | 🐛 0 | 🌐 Python | 📅 2026-11-24 - Telegram terminal client.
 * [visa-cli](https://github.com/rand-net/visa-cli) ⚠️ Archived - Visa Requirements terminal interface.
 
 ## Ruby
 
-* [rbenv](https://github.com/rbenv/rbenv) ⭐ 16,753 | 🐛 21 | 🌐 Shell | 📅 2026-07-14 - Groom your app’s Ruby environment.
+* [rbenv](https://github.com/rbenv/rbenv) ⭐ 16,755 | 🐛 21 | 🌐 Shell | 📅 2026-07-14 - Groom your app’s Ruby environment.
 * [ruby-build](https://github.com/rbenv/ruby-build) ⭐ 3,990 | 🐛 4 | 🌐 Shell | 📅 2026-11-23 - Compile and install Ruby.
 
 ## Rust
 
-* [rustup](https://github.com/rust-lang-nursery/rustup.rs) ⭐ 7,146 | 🐛 433 | 🌐 Rust | 📅 2026-11-27 - Rust toolchain installer.
+* [rustup](https://github.com/rust-lang-nursery/rustup.rs) ⭐ 7,146 | 🐛 433 | 🌐 Rust | 📅 2026-11-28 - Rust toolchain installer.
 * [project init](https://github.com/vmchale/project-init) ⚠️ Archived - Project templates in rust.
 * [Tree Ring Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory) ⭐ 24 | 🐛 3 | 🌐 Rust | 📅 2026-09-17 - Local-first memory lifecycle CLI for AI agents with SQLite/FTS recall, forgetting, audit, consolidation, and TUI.
 
@@ -138,25 +138,25 @@
 
 ## Text editors
 
-* [neovim](https://github.com/neovim/neovim) ⭐ 103,891 | 🐛 1,968 | 🌐 Vim Script | 📅 2026-11-27 - Vim-fork focused on extensibility and usability.
-* [helix](https://github.com/helix-editor/helix) ⭐ 47,065 | 🐛 1,772 | 🌐 Rust | 📅 2026-11-20 - A Kakoune / Neovim inspired editor, written in Rust.
-* [vim](https://github.com/vim/vim) ⭐ 41,317 | 🐛 1,785 | 🌐 Vim Script | 📅 2026-11-28 - Modal text editor.
-* [micro](https://github.com/zyedidia/micro) ⭐ 29,989 | 🐛 907 | 🌐 Go | 📅 2026-11-28 - Modern and intuitive terminal-based text editor.
-* [kakoune](https://github.com/mawww/kakoune) ⭐ 11,158 | 🐛 928 | 🌐 C++ | 📅 2026-11-25 - Modal editor with multi selections.
+* [neovim](https://github.com/neovim/neovim) ⭐ 103,893 | 🐛 1,969 | 🌐 Vim Script | 📅 2026-11-29 - Vim-fork focused on extensibility and usability.
+* [helix](https://github.com/helix-editor/helix) ⭐ 47,091 | 🐛 1,774 | 🌐 Rust | 📅 2026-11-20 - A Kakoune / Neovim inspired editor, written in Rust.
+* [vim](https://github.com/vim/vim) ⭐ 41,312 | 🐛 1,782 | 🌐 Vim Script | 📅 2026-11-28 - Modal text editor.
+* [micro](https://github.com/zyedidia/micro) ⭐ 30,003 | 🐛 907 | 🌐 Go | 📅 2026-11-29 - Modern and intuitive terminal-based text editor.
+* [kakoune](https://github.com/mawww/kakoune) ⭐ 11,161 | 🐛 928 | 🌐 C++ | 📅 2026-11-25 - Modal editor with multi selections.
 * [emacs](https://www.explainshell.com/explain/emacs) - Extendable/customizable text editor.
 
 ## Web
 
-* [create-react-app](https://github.com/facebookincubator/create-react-app) ⭐ 103,224 | 🐛 2,406 | 🌐 JavaScript | 📅 2025-02-15 - Create React apps with no build configuration.
+* [create-react-app](https://github.com/facebookincubator/create-react-app) ⭐ 103,223 | 🐛 2,406 | 🌐 JavaScript | 📅 2025-02-15 - Create React apps with no build configuration.
 * [up](https://github.com/apex/up) ⭐ 8,784 | 🐛 295 | 🌐 Go | 📅 2024-03-15 - Deploy infinitely scalable serverless apps, apis, and sites in seconds to AWS.
 * [preact](https://github.com/developit/preact-cli) ⭐ 4,653 | 🐛 77 | 🌐 JavaScript | 📅 2024-03-27 - Create preact app.
-* [urlsup](https://github.com/simeg/urlsup) ⭐ 18 | 🐛 1 | 🌐 Rust | 📅 2026-09-01 - CLI to validate URLs in files.
+* [urlsup](https://github.com/simeg/urlsup) ⭐ 19 | 🐛 1 | 🌐 Rust | 📅 2026-09-01 - CLI to validate URLs in files.
 * [prerenderbuddy cli](https://github.com/kopachlager/prerenderbuddy-cli) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-14 - CLI utility for crawler visibility checks and raw-vs-rendered website comparisons for SEO and bot indexing workflows.
 
 ## Logging
 
-* [goaccess](https://github.com/allinurl/goaccess) ⭐ 21,161 | 🐛 449 | 🌐 C | 📅 2026-11-26 - Real-time web log analyzer and interactive viewer that runs in a terminal in nix systems or through your browser.
-* [lnav](https://github.com/tstack/lnav) ⭐ 10,831 | 🐛 297 | 🌐 C++ | 📅 2026-11-25 - Advanced log file viewer for the small-scale; Watch and analyze your log files from a terminal.
+* [goaccess](https://github.com/allinurl/goaccess) ⭐ 21,163 | 🐛 449 | 🌐 C | 📅 2026-11-26 - Real-time web log analyzer and interactive viewer that runs in a terminal in nix systems or through your browser.
+* [lnav](https://github.com/tstack/lnav) ⭐ 10,832 | 🐛 297 | 🌐 C++ | 📅 2026-11-28 - Advanced log file viewer for the small-scale; Watch and analyze your log files from a terminal.
 * [angle-grinder](https://github.com/rcoh/angle-grinder) ⭐ 3,769 | 🐛 29 | 🌐 Rust | 📅 2026-02-05 - Slice and dice logs on the command line.
 * [red](https://github.com/antonmedv/red) ⭐ 1,490 | 🐛 1 | 🌐 Go | 📅 2026-05-12 - Terminal log analysis tools.
 * [agenttrace](https://github.com/luoyuctl/agenttrace) ⭐ 158 | 🐛 5 | 🌐 Rust | 📅 2026-11-23 - Inspect AI coding agent logs for cost, failures, latency, anomalies, and health gates.
@@ -164,88 +164,88 @@
 
 ## Other
 
-* [fzf](https://github.com/junegunn/fzf) ⭐ 84,521 | 🐛 341 | 🌐 Go | 📅 2026-11-24 - Command-line fuzzy finder.
+* [fzf](https://github.com/junegunn/fzf) ⭐ 84,555 | 🐛 341 | 🌐 Go | 📅 2026-11-24 - Command-line fuzzy finder.
 * [you-get](https://github.com/soimort/you-get) ⭐ 56,851 | 🐛 382 | 🌐 Python | 📅 2026-11-15 - Dumb downloader that scrapes the web.
-* [fd](https://github.com/sharkdp/fd) ⭐ 45,227 | 🐛 206 | 🌐 Rust | 📅 2026-11-25 - Simple, fast and user-friendly alternative to 'find'.
-* [aria2A](https://github.com/aria2/aria2) ⭐ 43,637 | 🐛 1,188 | 🌐 C++ | 📅 2026-06-25 - Lightweight multi-protocol & multi-source, cross platform download utility.
-* [croc](https://github.com/schollz/croc) ⭐ 41,065 | 🐛 2 | 🌐 Go | 📅 2026-11-27 - Easily get things from one computer to another.
-* [zoxide](https://github.com/ajeetdsouza/zoxide) ⭐ 40,810 | 🐛 165 | 🌐 Rust | 📅 2026-11-25 - cd command that learns your habits.
-* [just](https://github.com/casey/just) ⭐ 36,881 | 🐛 176 | 🌐 Rust | 📅 2026-11-15 - Handy way to save and run project-specific commands.
-* [jq](https://github.com/stedolan/jq) ⭐ 36,358 | 🐛 468 | 🌐 C | 📅 2026-11-02 - Command-line JSON processor. ([Mastering JQ](https://codefaster.substack.com/p/mastering-jq-part-1-59c))
-* [Czkawka](https://github.com/qarmin/czkawka) ⭐ 35,583 | 🐛 290 | 🌐 Fluent | 📅 2026-11-26 - Multi functional app to find duplicates, empty folders, similar images etc.
-* [delta](https://github.com/dandavison/delta) ⭐ 32,887 | 🐛 507 | 🌐 Rust | 📅 2026-11-27 - Syntax-highlighter for git and diff output.
-* [hyperfine](https://github.com/sharkdp/hyperfine) ⭐ 29,387 | 🐛 84 | 🌐 Rust | 📅 2026-11-01 - Command-line benchmarking tool.
-* [glow](https://github.com/charmbracelet/glow) ⭐ 28,224 | 🐛 274 | 🌐 Go | 📅 2026-11-25 - Render markdown on the CLI, with pizzazz.
+* [fd](https://github.com/sharkdp/fd) ⭐ 45,268 | 🐛 202 | 🌐 Rust | 📅 2026-11-28 - Simple, fast and user-friendly alternative to 'find'.
+* [aria2A](https://github.com/aria2/aria2) ⭐ 43,650 | 🐛 1,189 | 🌐 C++ | 📅 2026-06-25 - Lightweight multi-protocol & multi-source, cross platform download utility.
+* [croc](https://github.com/schollz/croc) ⭐ 41,071 | 🐛 2 | 🌐 Go | 📅 2026-11-27 - Easily get things from one computer to another.
+* [zoxide](https://github.com/ajeetdsouza/zoxide) ⭐ 40,837 | 🐛 165 | 🌐 Rust | 📅 2026-11-25 - cd command that learns your habits.
+* [just](https://github.com/casey/just) ⭐ 36,902 | 🐛 176 | 🌐 Rust | 📅 2026-11-15 - Handy way to save and run project-specific commands.
+* [jq](https://github.com/stedolan/jq) ⭐ 36,388 | 🐛 473 | 🌐 C | 📅 2026-11-02 - Command-line JSON processor. ([Mastering JQ](https://codefaster.substack.com/p/mastering-jq-part-1-59c))
+* [Czkawka](https://github.com/qarmin/czkawka) ⭐ 35,614 | 🐛 290 | 🌐 Fluent | 📅 2026-11-26 - Multi functional app to find duplicates, empty folders, similar images etc.
+* [delta](https://github.com/dandavison/delta) ⭐ 32,909 | 🐛 506 | 🌐 Rust | 📅 2026-11-28 - Syntax-highlighter for git and diff output.
+* [hyperfine](https://github.com/sharkdp/hyperfine) ⭐ 29,403 | 🐛 85 | 🌐 Rust | 📅 2026-11-01 - Command-line benchmarking tool.
+* [glow](https://github.com/charmbracelet/glow) ⭐ 28,239 | 🐛 274 | 🌐 Go | 📅 2026-11-25 - Render markdown on the CLI, with pizzazz.
 * [ag](https://github.com/ggreer/the_silver_searcher) ⭐ 27,121 | 🐛 565 | 🌐 C | 📅 2024-06-16 - Recursively search for pattern.
-* [Difftastic](https://github.com/Wilfred/difftastic) ⭐ 26,279 | 🐛 291 | 🌐 Rust | 📅 2026-11-19 - Syntax-aware structured diff tool. ([HN](https://news.ycombinator.com/item?id=27768861))
-* [asdf](https://github.com/asdf-vm/asdf) ⭐ 25,632 | 🐛 156 | 🌐 Go | 📅 2026-11-11 - Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more.
+* [Difftastic](https://github.com/Wilfred/difftastic) ⭐ 26,287 | 🐛 291 | 🌐 Rust | 📅 2026-11-19 - Syntax-aware structured diff tool. ([HN](https://news.ycombinator.com/item?id=27768861))
+* [asdf](https://github.com/asdf-vm/asdf) ⭐ 25,631 | 🐛 156 | 🌐 Go | 📅 2026-11-11 - Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more.
 * [exa](https://github.com/ogham/exa) ⭐ 24,451 | 🐛 214 | 🌐 Rust | 📅 2024-09-24 - Replacement for ls written in Rust.
 * [pkg](https://github.com/zeit/pkg) ⚠️ Archived - Package your node.js project into an executable.
 * [neofetch](https://github.com/dylanaraps/neofetch) ⚠️ Archived - Displays information about your operating system, software and hardware in an aesthetic and visually pleasing way.
-* [RustScan](https://github.com/RustScan/RustScan) ⭐ 20,844 | 🐛 21 | 🌐 Rust | 📅 2026-11-04 - Modern Port Scanner.
+* [RustScan](https://github.com/RustScan/RustScan) ⭐ 20,851 | 🐛 21 | 🌐 Rust | 📅 2026-11-04 - Modern Port Scanner.
 * [gotty](https://github.com/yudai/gotty) ⭐ 19,555 | 🐛 159 | 🌐 Go | 📅 2024-08-01 - Share your terminal as a web application.
-* [navi](https://github.com/denisidoro/navi) ⭐ 17,901 | 🐛 131 | 🌐 Rust | 📅 2026-10-16 - Interactive cheatsheet tool for the command-line.
-* [ctop](https://github.com/bcicen/ctop) ⭐ 17,859 | 🐛 122 | 🌐 Go | 📅 2024-07-08 - Container metric viewer.
-* [wtf](https://github.com/wtfutil/wtf) ⭐ 17,158 | 🐛 107 | 🌐 Go | 📅 2026-11-25 - Personal information dashboard for your terminal.
-* [now](https://github.com/zeit/now) ⭐ 16,682 | 🐛 848 | 🌐 TypeScript | 📅 2026-11-25 - Develop. Preview. Ship.
-* [yq](https://github.com/mikefarah/yq) ⭐ 16,371 | 🐛 351 | 🌐 Go | 📅 2026-11-27 - Portable command-line YAML processor.
-* [lsd](https://github.com/Peltoche/lsd) ⭐ 16,336 | 🐛 218 | 🌐 Rust | 📅 2026-08-17 - Next gen ls command.
-* [direnv](https://github.com/direnv/direnv) ⭐ 15,562 | 🐛 349 | 🌐 Go | 📅 2026-11-23 - Unclutter your .profile.
-* [duf](https://github.com/muesli/duf) ⭐ 15,412 | 🐛 89 | 🌐 Go | 📅 2026-11-15 - Disk Usage/Free Utility.
+* [navi](https://github.com/denisidoro/navi) ⭐ 17,904 | 🐛 131 | 🌐 Rust | 📅 2026-10-16 - Interactive cheatsheet tool for the command-line.
+* [ctop](https://github.com/bcicen/ctop) ⭐ 17,861 | 🐛 122 | 🌐 Go | 📅 2024-07-08 - Container metric viewer.
+* [wtf](https://github.com/wtfutil/wtf) ⭐ 17,157 | 🐛 95 | 🌐 Go | 📅 2026-11-28 - Personal information dashboard for your terminal.
+* [now](https://github.com/zeit/now) ⭐ 16,690 | 🐛 847 | 🌐 TypeScript | 📅 2026-11-25 - Develop. Preview. Ship.
+* [yq](https://github.com/mikefarah/yq) ⭐ 16,383 | 🐛 354 | 🌐 Go | 📅 2026-11-27 - Portable command-line YAML processor.
+* [lsd](https://github.com/Peltoche/lsd) ⭐ 16,338 | 🐛 218 | 🌐 Rust | 📅 2026-08-17 - Next gen ls command.
+* [direnv](https://github.com/direnv/direnv) ⭐ 15,565 | 🐛 351 | 🌐 Go | 📅 2026-11-23 - Unclutter your .profile.
+* [duf](https://github.com/muesli/duf) ⭐ 15,411 | 🐛 92 | 🌐 Go | 📅 2026-11-15 - Disk Usage/Free Utility.
 * [mackup](https://github.com/lra/mackup) ⭐ 15,361 | 🐛 291 | 🌐 Python | 📅 2026-11-17 - Keep your application settings in sync (OS X/Linux).
-* [scipy](https://github.com/scipy/scipy) ⭐ 15,262 | 🐛 1,947 | 🌐 Python | 📅 2026-11-27 - Open-source software for mathematics, science, and engineering.
-* [tokei](https://github.com/Aaronepower/tokei) ⭐ 15,146 | 🐛 260 | 🌐 Rust | 📅 2026-09-06 - Display statistics about your code. ([Reddit](https://www.reddit.com/r/rust/comments/hdr6gd/announcing_tokei_12_a_fast_accurate_code_analysis/))
-* [espanso](https://github.com/federico-terzi/espanso) ⭐ 14,848 | 🐛 595 | 🌐 Rust | 📅 2026-11-22 - Cross-platform Text Expander written in Rust.
-* [bottom](https://github.com/ClementTsang/bottom) ⭐ 14,321 | 🐛 94 | 🌐 Rust | 📅 2026-11-28 - Cross-platform graphical process/system monitor with a customizable interface and a multitude of features.
-* [pgcli](https://github.com/dbcli/pgcli) ⭐ 13,463 | 🐛 58 | 🌐 Python | 📅 2026-11-04 - Postgres CLI with autocompletion and syntax highlighting.
-* [broot](https://github.com/Canop/broot) ⭐ 13,221 | 🐛 103 | 🌐 Rust | 📅 2026-11-12 - New way to see and navigate directory trees.
-* [gping](https://github.com/orf/gping) ⭐ 12,760 | 🐛 44 | 🌐 Rust | 📅 2026-11-26 - Ping, but with a graph.
-* [dust](https://github.com/bootandy/dust) ⭐ 12,752 | 🐛 9 | 🌐 Rust | 📅 2026-11-25 - More intuitive version of du in rust.
-* [mycli](https://github.com/dbcli/mycli) ⭐ 12,005 | 🐛 0 | 🌐 Python | 📅 2026-11-27 - Terminal Client for MySQL with AutoCompletion and Syntax Highlighting.
-* [hexyl](https://github.com/sharkdp/hexyl) ⭐ 10,349 | 🐛 44 | 🌐 Rust | 📅 2026-04-30 - Command-line hex viewer.
-* [miller](https://github.com/johnkerl/miller) ⭐ 10,071 | 🐛 75 | 🌐 Go | 📅 2026-11-28 - Like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON.
-* [rga](https://github.com/phiresky/ripgrep-all) ⭐ 9,949 | 🐛 82 | 🌐 Rust | 📅 2026-09-17 - Ripgrep, but also search in PDFs, E-Books, Office documents, zip, tar.gz, etc.
-* [visidata](https://github.com/saulpw/visidata) ⭐ 9,486 | 🐛 9 | 🌐 Python | 📅 2026-11-11 - Terminal spreadsheet multitool for discovering and arranging data.
-* [scc](https://github.com/boyter/scc) ⭐ 8,904 | 🐛 27 | 🌐 Go | 📅 2026-11-26 - Very fast accurate code counter with complexity calculations and COCOMO estimates.
-* [jc](https://github.com/kellyjonbrazil/jc) ⭐ 8,711 | 🐛 38 | 🌐 Python | 📅 2026-11-27 - Serializes the output of popular gnu linux command line tools and file types to structured JSON output. This allows piping of output to tools like jq.
-* [wego](https://github.com/schachmat/wego) ⭐ 8,573 | 🐛 18 | 🌐 Go | 📅 2026-11-01 - Weather app for the terminal.
-* [dasel](https://github.com/TomWright/dasel) ⭐ 8,123 | 🐛 34 | 🌐 Go | 📅 2026-11-02 - Allows you to query and modify data structures using selector strings.
+* [scipy](https://github.com/scipy/scipy) ⭐ 15,262 | 🐛 1,957 | 🌐 Python | 📅 2026-11-28 - Open-source software for mathematics, science, and engineering.
+* [tokei](https://github.com/Aaronepower/tokei) ⭐ 15,155 | 🐛 260 | 🌐 Rust | 📅 2026-09-06 - Display statistics about your code. ([Reddit](https://www.reddit.com/r/rust/comments/hdr6gd/announcing_tokei_12_a_fast_accurate_code_analysis/))
+* [espanso](https://github.com/federico-terzi/espanso) ⭐ 14,853 | 🐛 598 | 🌐 Rust | 📅 2026-11-29 - Cross-platform Text Expander written in Rust.
+* [bottom](https://github.com/ClementTsang/bottom) ⭐ 14,337 | 🐛 93 | 🌐 Rust | 📅 2026-11-29 - Cross-platform graphical process/system monitor with a customizable interface and a multitude of features.
+* [pgcli](https://github.com/dbcli/pgcli) ⭐ 13,464 | 🐛 58 | 🌐 Python | 📅 2026-11-28 - Postgres CLI with autocompletion and syntax highlighting.
+* [broot](https://github.com/Canop/broot) ⭐ 13,231 | 🐛 103 | 🌐 Rust | 📅 2026-11-12 - New way to see and navigate directory trees.
+* [dust](https://github.com/bootandy/dust) ⭐ 12,772 | 🐛 9 | 🌐 Rust | 📅 2026-11-25 - More intuitive version of du in rust.
+* [gping](https://github.com/orf/gping) ⭐ 12,762 | 🐛 44 | 🌐 Rust | 📅 2026-11-26 - Ping, but with a graph.
+* [mycli](https://github.com/dbcli/mycli) ⭐ 12,005 | 🐛 2 | 🌐 Python | 📅 2026-11-28 - Terminal Client for MySQL with AutoCompletion and Syntax Highlighting.
+* [hexyl](https://github.com/sharkdp/hexyl) ⭐ 10,357 | 🐛 44 | 🌐 Rust | 📅 2026-04-30 - Command-line hex viewer.
+* [miller](https://github.com/johnkerl/miller) ⭐ 10,070 | 🐛 77 | 🌐 Go | 📅 2026-11-28 - Like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON.
+* [rga](https://github.com/phiresky/ripgrep-all) ⭐ 9,951 | 🐛 82 | 🌐 Rust | 📅 2026-09-17 - Ripgrep, but also search in PDFs, E-Books, Office documents, zip, tar.gz, etc.
+* [visidata](https://github.com/saulpw/visidata) ⭐ 9,485 | 🐛 9 | 🌐 Python | 📅 2026-11-11 - Terminal spreadsheet multitool for discovering and arranging data.
+* [scc](https://github.com/boyter/scc) ⭐ 8,908 | 🐛 27 | 🌐 Go | 📅 2026-11-26 - Very fast accurate code counter with complexity calculations and COCOMO estimates.
+* [jc](https://github.com/kellyjonbrazil/jc) ⭐ 8,711 | 🐛 37 | 🌐 Python | 📅 2026-11-29 - Serializes the output of popular gnu linux command line tools and file types to structured JSON output. This allows piping of output to tools like jq.
+* [wego](https://github.com/schachmat/wego) ⭐ 8,574 | 🐛 18 | 🌐 Go | 📅 2026-11-01 - Weather app for the terminal.
+* [dasel](https://github.com/TomWright/dasel) ⭐ 8,128 | 🐛 34 | 🌐 Go | 📅 2026-11-02 - Allows you to query and modify data structures using selector strings.
 * [McFly](https://github.com/cantino/mcfly) ⭐ 7,834 | 🐛 141 | 🌐 Rust | 📅 2026-11-24 - Fly through your shell history.
-* [sd](https://github.com/chmln/sd) ⭐ 7,482 | 🐛 88 | 🌐 Rust | 📅 2026-02-25 - Intuitive find & replace CLI.
+* [sd](https://github.com/chmln/sd) ⭐ 7,489 | 🐛 88 | 🌐 Rust | 📅 2026-02-25 - Intuitive find & replace CLI.
 * [ffsend](https://github.com/timvisee/ffsend) ⭐ 7,426 | 🐛 33 | 🌐 Rust | 📅 2025-11-20 - Easily and securely share files from the command line. A fully featured Firefox Send client.
-* [watchexec](https://github.com/watchexec/watchexec) ⭐ 7,353 | 🐛 42 | 🌐 Rust | 📅 2026-11-27 - Executes commands in response to file modifications.
-* [buku](https://github.com/jarun/buku) ⭐ 7,257 | 🐛 7 | 🌐 Python | 📅 2026-11-27 - Browser-independent bookmark manager.
-* [skim](https://github.com/lotabout/skim) ⭐ 7,023 | 🐛 9 | 🌐 Rust | 📅 2026-11-25 - Fuzzy Finder in rust.
+* [watchexec](https://github.com/watchexec/watchexec) ⭐ 7,361 | 🐛 42 | 🌐 Rust | 📅 2026-11-27 - Executes commands in response to file modifications.
+* [buku](https://github.com/jarun/buku) ⭐ 7,257 | 🐛 8 | 🌐 Python | 📅 2026-11-27 - Browser-independent bookmark manager.
+* [skim](https://github.com/lotabout/skim) ⭐ 7,024 | 🐛 10 | 🌐 Rust | 📅 2026-11-28 - Fuzzy Finder in rust.
 * [fkill](https://github.com/sindresorhus/fkill-cli) ⭐ 7,013 | 🐛 6 | 🌐 JavaScript | 📅 2025-11-09 - Kill processes.
-* [tealdeer](https://github.com/dbrgn/tealdeer) ⭐ 6,696 | 🐛 21 | 🌐 Rust | 📅 2026-10-24 - Very fast implementation of tldr in Rust.
-* [dua](https://github.com/Byron/dua-cli) ⭐ 6,509 | 🐛 4 | 🌐 Rust | 📅 2026-11-24 - View disk space usage and delete unwanted data, fast.
+* [tealdeer](https://github.com/dbrgn/tealdeer) ⭐ 6,700 | 🐛 21 | 🌐 Rust | 📅 2026-10-24 - Very fast implementation of tldr in Rust.
+* [dua](https://github.com/Byron/dua-cli) ⭐ 6,514 | 🐛 1 | 🌐 Rust | 📅 2026-11-28 - View disk space usage and delete unwanted data, fast.
 * [Pueue](https://github.com/Nukesor/pueue) ⭐ 6,444 | 🐛 22 | 🌐 Rust | 📅 2026-11-18 - Daemon for managing long running shell commands.
-* [procs](https://github.com/dalance/procs) ⭐ 6,271 | 🐛 41 | 🌐 Rust | 📅 2026-11-26 - Modern replacement for ps written in Rust.
-* [gdu](https://github.com/dundee/gdu) ⭐ 6,231 | 🐛 55 | 🌐 Go | 📅 2026-11-25 - Disk usage analyzer with console interface written in Go.
+* [procs](https://github.com/dalance/procs) ⭐ 6,274 | 🐛 41 | 🌐 Rust | 📅 2026-11-26 - Modern replacement for ps written in Rust.
+* [gdu](https://github.com/dundee/gdu) ⭐ 6,231 | 🐛 58 | 🌐 Go | 📅 2026-11-25 - Disk usage analyzer with console interface written in Go.
 * [googler](https://github.com/jarun/googler) ⚠️ Archived - Google from the terminal.
 * [fasd](https://github.com/clvv/fasd) ⚠️ Archived - Quick access to files and directories.
-* [entr](http://entrproject.org/) - Run arbitrary commands when files change. ([Article](https://jvns.ca/blog/2020/06/28/entr/)) ([Code](https://github.com/eradman/entr) ⭐ 5,734 | 🐛 0 | 🌐 C | 📅 2026-10-16)
-* [gifski](https://github.com/ImageOptim/gifski) ⭐ 5,720 | 🐛 38 | 🌐 Rust | 📅 2026-06-17 - GIF encoder. Squeezes maximum possible quality from the awful GIF format.
+* [entr](http://entrproject.org/) - Run arbitrary commands when files change. ([Article](https://jvns.ca/blog/2020/06/28/entr/)) ([Code](https://github.com/eradman/entr) ⭐ 5,732 | 🐛 0 | 🌐 C | 📅 2026-10-16)
+* [gifski](https://github.com/ImageOptim/gifski) ⭐ 5,722 | 🐛 38 | 🌐 Rust | 📅 2026-06-17 - GIF encoder. Squeezes maximum possible quality from the awful GIF format.
 * [Viddy](https://github.com/sachaos/viddy) ⭐ 5,454 | 🐛 40 | 🌐 Rust | 📅 2026-08-16 - Modern watch command. Time machine and pager etc.
-* [chroma](https://github.com/alecthomas/chroma) ⭐ 5,088 | 🐛 5 | 🌐 Go | 📅 2026-11-27 - General purpose syntax highlighter in pure Go.
-* [xplr](https://github.com/sayanarijit/xplr) ⭐ 4,855 | 🐛 4 | 🌐 Rust | 📅 2026-11-17 - Hackable, minimal, fast TUI file explorer, stealing ideas from nnn and fzf.
+* [chroma](https://github.com/alecthomas/chroma) ⭐ 5,089 | 🐛 6 | 🌐 Go | 📅 2026-11-28 - General purpose syntax highlighter in pure Go.
+* [xplr](https://github.com/sayanarijit/xplr) ⭐ 4,856 | 🐛 4 | 🌐 Rust | 📅 2026-11-17 - Hackable, minimal, fast TUI file explorer, stealing ideas from nnn and fzf.
 * [noti](https://github.com/variadico/noti) ⚠️ Archived - Monitor a process and trigger a notification.
-* [wifi-password](https://github.com/rauchg/wifi-password) ⭐ 4,581 | 🐛 28 | 🌐 Shell | 📅 2024-06-13 - Get wifi pass.
-* [lychee](https://github.com/lycheeverse/lychee) ⭐ 4,163 | 🐛 85 | 🌐 Rust | 📅 2026-11-23 - Fast, async, resource-friendly link checker written in Rust.
-* [jq in Go](https://github.com/itchyny/gojq) ⭐ 3,823 | 🐛 19 | 🌐 Go | 📅 2026-11-26 - Pure Go implementation of jq.
-* [ugrep](https://github.com/Genivia/ugrep) ⭐ 3,339 | 🐛 13 | 🌐 C++ | 📅 2026-11-24 - Ultra fast grep with interactive query UI.
+* [wifi-password](https://github.com/rauchg/wifi-password) ⭐ 4,582 | 🐛 28 | 🌐 Shell | 📅 2024-06-13 - Get wifi pass.
+* [lychee](https://github.com/lycheeverse/lychee) ⭐ 4,163 | 🐛 86 | 🌐 Rust | 📅 2026-11-23 - Fast, async, resource-friendly link checker written in Rust.
+* [jq in Go](https://github.com/itchyny/gojq) ⭐ 3,822 | 🐛 16 | 🌐 Go | 📅 2026-11-28 - Pure Go implementation of jq.
+* [ugrep](https://github.com/Genivia/ugrep) ⭐ 3,341 | 🐛 13 | 🌐 C++ | 📅 2026-11-24 - Ultra fast grep with interactive query UI.
 * [viu](https://github.com/atanunq/viu) ⭐ 3,318 | 🐛 51 | 🌐 Rust | 📅 2025-12-15 - Command-line application to view images from the terminal written in Rust.
-* [fzy](https://github.com/jhawthorn/fzy) ⭐ 3,317 | 🐛 59 | 🌐 C | 📅 2025-07-29 - Better fuzzy finder.
+* [fzy](https://github.com/jhawthorn/fzy) ⭐ 3,318 | 🐛 59 | 🌐 C | 📅 2025-07-29 - Better fuzzy finder.
 * [ccat](https://github.com/jingweno/ccat) ⭐ 3,206 | 🐛 41 | 🌐 Go | 📅 2022-09-05 - Colorizing `cat`.
 * [zenith](https://github.com/bvaisvil/zenith) ⭐ 3,077 | 🐛 40 | 🌐 Rust | 📅 2026-10-01 - Sort of like top or htop but with zoom-able charts, network, and disk usage.
 * [termdash](https://github.com/mum4k/termdash) ⭐ 3,049 | 🐛 49 | 🌐 Go | 📅 2026-09-14 - Terminal based dashboard.
-* [FClones](https://github.com/pkolaczk/fclones) ⭐ 3,018 | 🐛 110 | 🌐 Rust | 📅 2025-03-03 - Efficient Duplicate File Finder.
-* [projen](https://github.com/projen/projen) ⭐ 2,964 | 🐛 217 | 🌐 TypeScript | 📅 2026-11-28 - Define and maintain complex project configuration through code.
+* [FClones](https://github.com/pkolaczk/fclones) ⭐ 3,020 | 🐛 110 | 🌐 Rust | 📅 2025-03-03 - Efficient Duplicate File Finder.
+* [projen](https://github.com/projen/projen) ⭐ 2,963 | 🐛 217 | 🌐 TypeScript | 📅 2026-11-28 - Define and maintain complex project configuration through code.
 * [chrome-cli](https://github.com/prasmussen/chrome-cli) ⭐ 2,817 | 🐛 56 | 🌐 Objective-C | 📅 2026-11-17 - Control Google Chrome from the command line.
-* [pspg](https://github.com/okbob/pspg) ⭐ 2,745 | 🐛 1 | 🌐 C | 📅 2026-11-24 - Postgres Pager.
-* [s](https://github.com/zquestz/s) ⭐ 2,622 | 🐛 0 | 🌐 Go | 📅 2026-10-31 - Web search from the terminal. Just opens in your browser.
-* [sq](https://github.com/neilotoole/sq) ⭐ 2,575 | 🐛 99 | 🌐 Go | 📅 2026-11-24 - Command line tool that provides jq-style access to structured data sources such as SQL databases, or document formats like CSV or Excel. ([Web](https://sq.io/))
-* [Graphtage](https://github.com/trailofbits/graphtage) ⭐ 2,493 | 🐛 27 | 🌐 Python | 📅 2026-11-24 - Semantic diff utility and library for tree-like files such as JSON, JSON5, XML, HTML, YAML, and CSV.
+* [pspg](https://github.com/okbob/pspg) ⭐ 2,745 | 🐛 1 | 🌐 C | 📅 2026-11-28 - Postgres Pager.
+* [s](https://github.com/zquestz/s) ⭐ 2,621 | 🐛 0 | 🌐 Go | 📅 2026-10-31 - Web search from the terminal. Just opens in your browser.
+* [sq](https://github.com/neilotoole/sq) ⭐ 2,575 | 🐛 111 | 🌐 Go | 📅 2026-11-29 - Command line tool that provides jq-style access to structured data sources such as SQL databases, or document formats like CSV or Excel. ([Web](https://sq.io/))
+* [Graphtage](https://github.com/trailofbits/graphtage) ⭐ 2,495 | 🐛 27 | 🌐 Python | 📅 2026-11-24 - Semantic diff utility and library for tree-like files such as JSON, JSON5, XML, HTML, YAML, and CSV.
 * [loc](https://github.com/cgag/loc) ⭐ 2,454 | 🐛 64 | 🌐 Rust | 📅 2024-04-21 - Count lines of code quickly.
 * [scons](https://github.com/SCons/scons) ⭐ 2,443 | 🐛 630 | 🌐 Python | 📅 2026-11-27 - Software construction tool.
 * [ls-lint](https://github.com/loeffel-io/ls-lint) ⭐ 2,436 | 🐛 51 | 🌐 Go | 📅 2026-11-22 - Extremely fast directory and filename linter - Bring some structure to your project directories. ([Docs](https://ls-lint.org/))
@@ -256,7 +256,7 @@
 * [gf](https://github.com/tomnomnom/gf) ⭐ 2,139 | 🐛 54 | 🌐 Go | 📅 2024-06-08 - Wrapper around grep, to help you grep for things.
 * [snallygaster](https://github.com/hannob/snallygaster) ⭐ 2,113 | 🐛 12 | 🌐 Python | 📅 2026-10-18 - Tool to scan for secret files on HTTP servers.
 * [sad](https://github.com/ms-jpq/sad) ⭐ 2,056 | 🐛 28 | 🌐 Rust | 📅 2026-11-15 - CLI search and replace. Show you a nice diff of proposed changes before you commit them.
-* [jump](https://github.com/gsamokovarov/jump) ⭐ 1,950 | 🐛 3 | 🌐 Go | 📅 2026-11-14 - Helps you navigate faster by learning your habits.
+* [jump](https://github.com/gsamokovarov/jump) ⭐ 1,949 | 🐛 3 | 🌐 Go | 📅 2026-11-14 - Helps you navigate faster by learning your habits.
 * [kalk](https://github.com/PaddiM8/kalk) ⭐ 1,937 | 🐛 45 | 🌐 Rust | 📅 2026-11-21 - Command line calculator that supports math-like syntax with user-defined variables, functions, derivation, integration, and complex numbers. ([Web](https://kalk.strct.net/)) ([HN](https://news.ycombinator.com/item?id=27333772))
 * [rip](https://github.com/nivekuil/rip) ⭐ 1,737 | 🐛 26 | 🌐 Rust | 📅 2024-04-08 - Safe and ergonomic alternative to rm.
 * [yank](https://github.com/mptre/yank) ⭐ 1,717 | 🐛 3 | 🌐 C | 📅 2026-07-16 - Yank terminal output to clipboard. ([HN](https://news.ycombinator.com/item?id=26608233))
@@ -267,17 +267,17 @@
 * [anew](https://github.com/tomnomnom/anew) ⭐ 1,657 | 🐛 8 | 🌐 Go | 📅 2024-01-12 - Tool for adding new lines to files, skipping duplicates.
 * [csvq](https://github.com/mithrandie/csvq) ⭐ 1,628 | 🐛 27 | 🌐 Go | 📅 2024-07-25 - SQL-like query language for csv.
 * [warp](https://github.com/spolu/warp?attempt=8) ⭐ 1,617 | 🐛 11 | 🌐 Go | 📅 2018-03-06 - Secure and simple terminal sharing.
-* [jwt-cli](https://github.com/mike-engel/jwt-cli) ⭐ 1,522 | 🐛 31 | 🌐 Rust | 📅 2026-11-23 - Super fast CLI tool to decode and encode JWTs built in Rust.
+* [jwt-cli](https://github.com/mike-engel/jwt-cli) ⭐ 1,523 | 🐛 31 | 🌐 Rust | 📅 2026-11-23 - Super fast CLI tool to decode and encode JWTs built in Rust.
 * [so](https://github.com/samtay/so) ⭐ 1,422 | 🐛 19 | 🌐 Rust | 📅 2025-06-30 - Terminal interface for Stack Overflow.
 * [misspell](https://github.com/client9/misspell) ⚠️ Archived - Correct commonly misspelled English words in source files.
 * [massren](https://github.com/laurent22/massren) ⭐ 1,401 | 🐛 13 | 🌐 Go | 📅 2024-12-08 - Easily rename multiple files using your text editor.
-* [grcov](https://github.com/mozilla/grcov) ⭐ 1,374 | 🐛 135 | 🌐 Rust | 📅 2026-11-24 - Collects and aggregates code coverage information for multiple source files.
+* [grcov](https://github.com/mozilla/grcov) ⭐ 1,375 | 🐛 135 | 🌐 Rust | 📅 2026-11-24 - Collects and aggregates code coverage information for multiple source files.
 * [hunter](https://github.com/rabite0/hunter) ⭐ 1,336 | 🐛 40 | 🌐 Rust | 📅 2022-09-26 - Ranger-like file browser written in rust.
 * [Rdfind](https://github.com/pauldreik/rdfind) ⭐ 1,324 | 🐛 66 | 🌐 C++ | 📅 2026-07-25 - Command line tool that finds duplicate files.
-* [bfs](https://github.com/tavianator/bfs) ⭐ 1,286 | 🐛 13 | 🌐 C | 📅 2026-11-26 - Breadth-first search for your files.
+* [bfs](https://github.com/tavianator/bfs) ⭐ 1,286 | 🐛 13 | 🌐 C | 📅 2026-11-28 - Breadth-first search for your files.
 * [diskus](https://github.com/sharkdp/diskus) ⭐ 1,269 | 🐛 16 | 🌐 Rust | 📅 2026-02-14 - Minimal, fast alternative to du -sh.
+* [capcut-cli](https://github.com/renezander030/capcut-cli) ⭐ 1,266 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-28 - Edit CapCut and JianYing video project drafts from the terminal.
 * [nat](https://github.com/willdoescode/nat) ⭐ 1,264 | 🐛 0 | 🌐 Rust | 📅 2021-05-28 - Complete replacement for the 'ls' command.
-* [capcut-cli](https://github.com/renezander030/capcut-cli) ⭐ 1,263 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-24 - Edit CapCut and JianYing video project drafts from the terminal.
 * [stow](https://github.com/aspiers/stow) ⭐ 1,162 | 🐛 46 | 🌐 Perl | 📅 2026-11-05 - Symlink farm manager program.
 * [rush](https://github.com/shenwei356/rush) ⭐ 1,138 | 🐛 0 | 🌐 Go | 📅 2026-11-27 - Cross-platform command-line tool for executing jobs in parallel.
 * [linkchecker](https://github.com/linkchecker/linkchecker) ⭐ 1,080 | 🐛 96 | 🌐 Python | 📅 2026-09-22 - Check links in web documents or full websites.
@@ -287,9 +287,9 @@
 * [amber](https://github.com/dalance/amber) ⭐ 954 | 🐛 20 | 🌐 Rust | 📅 2026-11-26 - Code search / replace tool.
 * [xcp](https://github.com/tarka/xcp) ⭐ 935 | 🐛 18 | 🌐 Rust | 📅 2026-11-22 - Extended cp.
 * [jiq](https://github.com/fiatjaf/jiq) ⚠️ Archived - jid on jq - interactive JSON query tool using jq expressions.
-* [jql](https://github.com/cube2222/jql) ⭐ 903 | 🐛 1 | 🌐 Go | 📅 2025-05-02 - Easy JSON Query Processor with a Lispy syntax in Go.
+* [jql](https://github.com/cube2222/jql) ⭐ 902 | 🐛 1 | 🌐 Go | 📅 2025-05-02 - Easy JSON Query Processor with a Lispy syntax in Go.
 * [ran](https://github.com/m3ng9i/ran) ⭐ 876 | 🐛 13 | 🌐 Go | 📅 2023-02-24 - Simple static web server written in Go.
-* [uni](https://github.com/arp242/uni) ⭐ 873 | 🐛 6 | 🌐 Go | 📅 2026-09-17 - Query the Unicode database from the commandline, with good support for emojis.
+* [uni](https://github.com/arp242/uni) ⭐ 872 | 🐛 6 | 🌐 Go | 📅 2026-09-17 - Query the Unicode database from the commandline, with good support for emojis.
 * [fcp](https://github.com/Svetlitski/fcp) ⭐ 864 | 🐛 16 | 🌐 Rust | 📅 2026-04-23 - Significantly faster alternative to the classic Unix cp command.
 * [Rustcat](https://github.com/robiot/rustcat) ⭐ 822 | 🐛 4 | 🌐 Rust | 📅 2024-07-20 - Netcat Alternative in Rust.
 * [pbgopy](https://github.com/nakabonne/pbgopy) ⭐ 817 | 🐛 6 | 🌐 Go | 📅 2026-04-29 - Copy and paste between devices.
@@ -303,7 +303,7 @@
 * [rnr](https://github.com/ChuckDaniels87/rnr) ⭐ 607 | 🐛 12 | 🌐 Rust | 📅 2026-10-05 - Command-line tool to batch rename files and directories.
 * [godu](https://github.com/viktomas/godu) ⭐ 599 | 🐛 19 | 🌐 Go | 📅 2026-11-09 - Simple golang utility helping to discover large files/folders.
 * [teip](https://github.com/greymd/teip) ⭐ 595 | 🐛 9 | 🌐 Rust | 📅 2026-04-22 - Select partial standard input and replace with the result of another command.
-* [gomi](https://github.com/b4b4r07/gomi) ⭐ 579 | 🐛 3 | 🌐 Go | 📅 2026-11-21 - Trash can in CLI.
+* [gomi](https://github.com/b4b4r07/gomi) ⭐ 580 | 🐛 3 | 🌐 Go | 📅 2026-11-21 - Trash can in CLI.
 * [rargs](https://github.com/lotabout/rargs) ⭐ 573 | 🐛 12 | 🌐 Rust | 📅 2023-07-30 - Kind of xargs + awk with pattern-matching support.
 * [hex](https://github.com/sitkevij/hex) ⭐ 571 | 🐛 1 | 🌐 Rust | 📅 2026-10-12 - Futuristic take on hexdump, made in Rust.
 * [imgur-screenshot](https://github.com/jomo/imgur-screenshot) ⚠️ Archived - Take screenshot selection, upload to Imgur. + more cool things.
@@ -452,9 +452,9 @@
 
 ## Related
 
-* [Awesome shell](https://github.com/alebcay/awesome-shell) ⭐ 38,036 | 🐛 197 | 📅 2025-08-28
+* [Awesome shell](https://github.com/alebcay/awesome-shell) ⭐ 38,041 | 🐛 197 | 📅 2025-08-28
 * [Awesome CLI apps](https://github.com/aharris88/awesome-cli-apps) ⚠️ Archived
-* [Structured text tools](https://github.com/dbohdan/structured-text-tools) ⭐ 7,149 | 🐛 12 | 📅 2026-10-16 - List of text-based file formats and command line tools for manipulating each.
+* [Structured text tools](https://github.com/dbohdan/structured-text-tools) ⭐ 7,149 | 🐛 11 | 📅 2026-10-16 - List of text-based file formats and command line tools for manipulating each.
 * [Awesome command line apps](https://github.com/herrbischoff/awesome-command-line-apps) ⚠️ Archived
 
 [![CC4](https://img.shields.io/badge/license-CC4-0a0a0a.svg?style=flat\&colorA=0a0a0a)](https://creativecommons.org/licenses/by/4.0/)
@@ -464,4 +464,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
